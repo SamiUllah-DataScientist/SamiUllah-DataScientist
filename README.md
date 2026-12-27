@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- COVER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a192f,50:112240,100:00b4d8&height=300&section=header&text=SAMI%20ULLAH&fontSize=70&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%7C%20Data%20Analyst%20%7C%20AI%20Learner&descAlignY=64&descSize=22&animation=fadeIn" width="100%" alt="Sami Ullah cover banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,50:112240,100:00b4d8&height=300&section=header&text=SAMI%20ULLAH&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20%7C%20Data%20Analyst%20%7C%20AI%20Learner&descAlignY=58&descSize=22" width="100%" alt="Sami Ullah cover banner"/>
 
 <!-- PROFILE PHOTO -->
 <img src="https://github.com/SamiUllah-DataScientist.png" width="180" alt="Sami Ullah profile photo"/>
@@ -119,14 +119,14 @@ My current focus is **Artificial Intelligence with Python** through DigiSkills, 
 
 <div align="center">
 
-### 🏆 GitHub Trophies
+<!-- trophies section removed -->
 
-<img src="https://github-profile-trophy.vercel.app/?username=SamiUllah-DataScientist&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" width="100%"/>
+<!-- GitHub trophies removed: service unavailable -->
 
 ### 📊 Profile Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=SamiUllah-DataScientist&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a192f&title_color=00b4d8&icon_color=00b4d8&text_color=ffffff&count_private=true" alt="GitHub stats" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamiUllah-DataScientist&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a192f&title_color=00b4d8&text_color=ffffff&langs_count=8" alt="Top languages" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SamiUllah-DataScientist&theme=tokyonight" alt="GitHub stats" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SamiUllah-DataScientist&theme=tokyonight" alt="Top languages" height="180"/>
 
 <br/>
 
@@ -134,7 +134,7 @@ My current focus is **Artificial Intelligence with Python** through DigiSkills, 
 
 ### 📈 Contribution Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamiUllah-DataScientist&theme=tokyo-night&bg_color=0a192f&color=ffffff&line=00b4d8&point=00b4d8&area=true&area_color=112240&hide_border=true&custom_title=Sami%20Ullah's%20Contribution%20Graph" alt="Contribution activity graph" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SamiUllah-DataScientist&theme=tokyonight" alt="Contribution activity graph" width="100%"/>
 
 <br/>
 
