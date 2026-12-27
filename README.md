@@ -1,14 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,50:112240,100:00b4d8&height=220&section=header&text=SAMI%20ULLAH&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Python%20%7C%20SQL%20%7C%20Power%20BI&descAlignY=58&descSize=20" width="100%"/>
+<!-- COVER BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a192f,50:112240,100:00b4d8&height=300&section=header&text=SAMI%20ULLAH&fontSize=70&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%7C%20Data%20Analyst%20%7C%20AI%20Learner&descAlignY=64&descSize=22&animation=fadeIn" width="100%" alt="Sami Ullah cover banner"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=BS+Data+Science+Student+%40+Virtual+University;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Learning+AI+with+Python;Building+Real-World+Data+Projects" alt="Typing SVG" /></a>
+<!-- PROFILE PHOTO -->
+<img src="https://github.com/SamiUllah-DataScientist.png" width="180" alt="Sami Ullah profile photo"/>
+
+# Sami Ullah
+
+### 🎓 BS Data Science Student @ Virtual University of Pakistan
+### 💻 Python · SQL · Excel · Power BI · Data Analytics · AI
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Turning+Data+into+Decisions+%F0%9F%93%8A;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Learning+Artificial+Intelligence+with+Python;Building+Real-World+Data+Science+Projects;Learn+%E2%86%92+Practice+%E2%86%92+Build+%E2%86%92+Document" alt="Typing SVG" /></a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/samiullah-data-science"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/SamiUllah-DataScientist"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/SamiUllah-DataScientist?tab=followers"><img src="https://img.shields.io/github/followers/SamiUllah-DataScientist?label=Followers&style=for-the-badge&color=00b4d8&logo=github" alt="GitHub followers"/></a>
+<a href="https://github.com/SamiUllah-DataScientist?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-112240?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 <img src="https://komarev.com/ghpvc/?username=SamiUllah-DataScientist&label=Profile%20Views&color=00b4d8&style=for-the-badge" alt="Profile views"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/📍_Islamabad-Pakistan-0a192f?style=flat-square" alt="Islamabad Pakistan"/>
+<img src="https://img.shields.io/badge/🎓_BS_Data_Science-5th_Semester-112240?style=flat-square" alt="BS Data Science"/>
+<img src="https://img.shields.io/badge/🤖_Currently-AI_with_Python-00b4d8?style=flat-square" alt="AI with Python"/>
+<img src="https://img.shields.io/badge/🚀_Open_to-Learning_%26_Collaboration-00b4d8?style=flat-square" alt="Open to collaboration"/>
 
 </div>
 
@@ -98,16 +115,32 @@ My current focus is **Artificial Intelligence with Python** through DigiSkills, 
 | Freelancing — DigiSkills | Freelancing |
 | Generative & Agentic AI Training | Generative AI |
 
-## 📈 GitHub Stats
+## 📈 GitHub Analytics Dashboard
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SamiUllah-DataScientist&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a192f" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamiUllah-DataScientist&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a192f" alt="Top languages" height="165"/>
+### 🏆 GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=SamiUllah-DataScientist&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" width="100%"/>
+
+### 📊 Profile Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=SamiUllah-DataScientist&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a192f&title_color=00b4d8&icon_color=00b4d8&text_color=ffffff&count_private=true" alt="GitHub stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamiUllah-DataScientist&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a192f&title_color=00b4d8&text_color=ffffff&langs_count=8" alt="Top languages" height="180"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=SamiUllah-DataScientist&theme=tokyonight&hide_border=true&background=0A192F" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=SamiUllah-DataScientist&theme=tokyonight&hide_border=true&background=0A192F&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" alt="GitHub streak" width="70%"/>
+
+### 📈 Contribution Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamiUllah-DataScientist&theme=tokyo-night&bg_color=0a192f&color=ffffff&line=00b4d8&point=00b4d8&area=true&area_color=112240&hide_border=true&custom_title=Sami%20Ullah's%20Contribution%20Graph" alt="Contribution activity graph" width="100%"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SamiUllah-DataScientist&label=Total%20Profile%20Views&color=00b4d8&style=for-the-badge" alt="Total profile views"/>
+<img src="https://img.shields.io/github/followers/SamiUllah-DataScientist?label=GitHub%20Followers&style=for-the-badge&color=112240&logo=github" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/SamiUllah-DataScientist?label=Total%20Stars&style=for-the-badge&color=00b4d8&logo=github" alt="Total stars"/>
 
 </div>
 
@@ -126,8 +159,10 @@ My current focus is **Artificial Intelligence with Python** through DigiSkills, 
 
 <br/><br/>
 
-*Thanks for visiting my profile! ⭐ Star a repo if you find it useful.*
+### 💡 *"Data tells a story — I am learning to tell it well."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:112240,100:0a192f&height=120&section=footer" width="100%"/>
+*Thanks for visiting my profile! ⭐ Star a repo if you find it useful, and let's connect and grow together.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:112240,100:0a192f&height=160&section=footer&text=Thank%20You%20for%20Visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer banner"/>
 
 </div>
