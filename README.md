@@ -4,7 +4,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,50:112240,100:00b4d8&height=300&section=header&text=SAMI%20ULLAH&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20%7C%20Data%20Analyst%20%7C%20AI%20Learner&descAlignY=58&descSize=22" width="100%" alt="Sami Ullah cover banner"/>
 
 <!-- PROFILE PHOTO -->
-<img src="https://github.com/SamiUllah-DataScientist.png" width="180" alt="Sami Ullah profile photo"/>
 
 # Sami Ullah
 
